@@ -81,8 +81,8 @@ A simple Flutter application demonstrating different types of button widgets wit
 
 **Output Preview:**
 
-- 📄 [View Source Code](./BUTTON%20WIDGETS.txt)
-- 🖼️ [View Screenshot](./BUTTON%20WIDGETS.png)
+- 📄 [View Source Code](./BUTTON_WIDGETS.txt)
+- 🖼️ [View Screenshot](./BUTTON_WIDGETS.webp)
 
 
 **Concepts Used:**
