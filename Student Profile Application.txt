@@ -27,7 +27,7 @@ class StudentApp extends StatelessWidget {
               ),
               SizedBox(height: 15),
               Text(
-                'Student Name:S.N.V.SASHANK REDDY,
+                'Student Name:S S V Manikanth,
                 style: TextStyle(fontSize: 22),
               ),
               Text(
