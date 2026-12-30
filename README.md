@@ -14,13 +14,6 @@ This repository contains my practical Flutter programs developed as part of my l
 
 A beginner-friendly Flutter application displaying a welcome message with a simple and clean user interface.
 
-**Output Preview:**
-
-
-
-- 📄 [View Source Code](./First%20flutter%20application.txt)
-- 🖼️ [View Screenshot](./Frist%20Flutter%20Application.png)
-
 **Concepts Used:**
 
 - MaterialApp
@@ -36,13 +29,6 @@ A beginner-friendly Flutter application displaying a welcome message with a simp
 
 A simple Flutter application that displays the traditional Hello World message using Flutter widgets.
 
-**Output Preview:**
-
-
-
-- 📄 [View Source Code](./Helloworld%20Flutter%20Application.txt)
-- 🖼️ [View Screenshot](./Helloworld%20Flutter%20Application.png)
-
 **Concepts Used:**
 
 - StatelessWidget
@@ -56,11 +42,6 @@ A simple Flutter application that displays the traditional Hello World message u
 ### 🔹 Program 03 – Student Profile Application
 
 A beginner-friendly Flutter application displaying student details with an icon in a simple and clean user interface.
-
-**Output Preview:**
-
-- 📄 [View Source Code](./Student%20Profile%20Application.txt)
-- 🖼️ [View Screenshot](./Student%20profile%20Application.png)
 
 **Concepts Used:**
 
@@ -78,12 +59,6 @@ A beginner-friendly Flutter application displaying student details with an icon 
 ### 🔹 Program 04 – Flutter Button Widgets
 
 A simple Flutter application demonstrating different types of button widgets with a clean and user-friendly interface. It includes TextButton, ElevatedButton, and IconButton to perform actions when clicked.
-
-**Output Preview:**
-
-- 📄 [View Source Code](./BUTTON%20WIDGETS.txt)
-- 🖼️ [View Screenshot](./BUTTON%20WIDGETS.webp)
-
 
 **Concepts Used:**
 
